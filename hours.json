@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "rev": 2026122903,
+ "covers_from": "2025-07-22",
+ "regimes": [
+  {
+   "from": "2025-03-04",
+   "krx": [
+    "09:00",
+    "15:30"
+   ],
+   "krx_after": null,
+   "nxt_pre": [
+    "08:00",
+    "08:50"
+   ],
+   "nxt_main": [
+    "09:00:30",
+    "15:20"
+   ],
+   "nxt_after": [
+    "15:40",
+    "20:00"
+   ],
+   "sources": []
+  },
+  {
+   "from": "2026-09-14",
+   "krx": [
+    "09:00",
+    "15:30"
+   ],
+   "krx_after": [
+    "16:00",
+    "20:00"
+   ],
+   "nxt_pre": [
+    "08:00",
+    "08:50"
+   ],
+   "nxt_main": [
+    "09:00:30",
+    "15:20"
+   ],
+   "nxt_after": [
+    "15:40",
+    "20:00"
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20260910157400008"
+    }
+   ]
+  },
+  {
+   "from": "2027-01-18",
+   "krx": [
+    "09:00",
+    "15:30"
+   ],
+   "krx_after": [
+    "16:00",
+    "20:00"
+   ],
+   "nxt_pre": [
+    "08:02",
+    "08:50"
+   ],
+   "nxt_main": [
+    "09:00:30",
+    "15:20"
+   ],
+   "nxt_after": [
+    "15:40",
+    "20:00"
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261020172700008"
+    },
+    {
+     "name": "서울경제",
+     "url": "https://www.sedaily.com/article/20103952"
+    },
+    {
+     "name": "전자신문",
+     "url": "https://www.etnews.com/20261215000229"
+    }
+   ]
+  }
+ ],
+ "days": {
+  "2025-11-13": {
+   "status": "confirmed",
+   "krx": [
+    "10:00",
+    "16:30"
+   ],
+   "nxt_pre": null,
+   "nxt_main": [
+    "10:00:30",
+    "16:20"
+   ],
+   "nxt_after": [
+    "16:40",
+    "20:00"
+   ],
+   "sources": [
+    {
+     "name": "비즈워치",
+     "url": "https://news.bizwatch.co.kr/article/market/2025/10/30/0017"
+    },
+    {
+     "name": "아시아경제",
+     "url": "https://core.asiae.co.kr/article/2025103012132576825"
+    }
+   ]
+  },
+  "2026-01-02": {
+   "status": "confirmed",
+   "krx": [
+    "10:00",
+    "15:30"
+   ],
+   "nxt_pre": null,
+   "nxt_main": [
+    "10:00:30",
+    "15:20"
+   ],
+   "sources": [
+    {
+     "name": "아시아경제",
+     "url": "https://core.asiae.co.kr/article/2025121810433063463"
+    }
+   ]
+  },
+  "2026-11-19": {
+   "status": "confirmed",
+   "krx": [
+    "10:00",
+    "16:30"
+   ],
+   "krx_after": [
+    "17:00",
+    "20:00"
+   ],
+   "nxt_pre": null,
+   "nxt_main": [
+    "10:00:30",
+    "16:20"
+   ],
+   "nxt_after": [
+    "16:40",
+    "20:00"
+   ],
+   "sources": [
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261118001244"
+    },
+    {
+     "name": "월요신문",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=320716"
+    },
+    {
+     "name": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026110510425587061"
+    }
+   ]
+  },
+  "2027-01-04": {
+   "status": "confirmed",
+   "krx": [
+    "10:00",
+    "15:30"
+   ],
+   "nxt_pre": null,
+   "nxt_main": [
+    "10:00:30",
+    "15:20"
+   ],
+   "sources": [
+    {
+     "name": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026121710063167746"
+    },
+    {
+     "name": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2662103"
+    },
+    {
+     "name": "디지털투데이",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723374"
+    }
+   ]
+  }
+ }
+}
