@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "rev": 2026122910,
+ "rev": 2026122911,
  "covers_from": "2025-07-22",
  "regimes": [
   {
@@ -167,6 +167,36 @@
     {
      "name": "MTN",
      "url": "https://news.mtn.co.kr/article/2026110510425587061"
+    }
+   ]
+  },
+  "2026-12-30": {
+   "status": "confirmed",
+   "krx": [
+    "10:00",
+    "15:30"
+   ],
+   "nxt_pre": null,
+   "nxt_main": [
+    "10:00:30",
+    "15:20"
+   ],
+   "sources": [
+    {
+     "name": "뉴스로드",
+     "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=70487"
+    },
+    {
+     "name": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261230_0003928841"
+    },
+    {
+     "name": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261230048500008"
+    },
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612300938129757"
     }
    ]
   },
